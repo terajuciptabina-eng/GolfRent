@@ -28,3 +28,16 @@
 .productType{display:inline-flex;align-items:center;width:max-content;margin:0 0 10px;padding:5px 8px;border-radius:3px;background:#eef2ed;color:#53675a;font-size:9px!important;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
 
 .catalogNote{margin:0 0 18px;color:#7b887f;font-size:12px;line-height:1.6}
+
+
+/* Course-based nearby rental discovery */
+.locationFinder{max-width:1100px;margin:24px auto 0;padding:30px 5%;background:#f0f4ed;border:1px solid #e1e9dc;display:grid;grid-template-columns:1fr 1.2fr;gap:18px 30px;align-items:center}
+.locationFinder h2{font-size:30px;margin:8px 0}.locationFinder p{font-size:12px;color:#78847b;margin:0}
+.locationControls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.locationControls label{display:grid;gap:7px;font-size:10px;color:#607064}
+.locationControls select{width:100%;min-width:0;padding:12px;border:1px solid #dce5d8;background:#fff;color:#243b2d;border-radius:4px;font:inherit;font-size:11px}
+.locationResult{grid-column:1/-1;border-top:1px solid #dce5d8;padding-top:14px;display:flex;justify-content:space-between;gap:15px;align-items:center;font-size:11px;color:#506451}
+.locationResult small{font-size:9px;color:#89948a}
+.pickupDistance{display:block!important;color:#6b8069!important;font-size:9px!important;margin:0 0 8px}
+@media(max-width:700px){.locationFinder{margin:16px 5% 0;padding:22px 18px;grid-template-columns:1fr;gap:16px}.locationControls{grid-template-columns:1fr 1fr}.locationResult{grid-column:auto;display:grid;gap:6px}.locationFinder h2{font-size:26px}}
+@media(max-width:420px){.locationControls{grid-template-columns:1fr}}
