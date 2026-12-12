@@ -22,3 +22,7 @@
 .checkoutNotice{display:flex;gap:10px;background:#f2f6ef;color:#63765f;padding:13px;border-radius:7px;font-size:11px;line-height:1.5}.checkoutNotice svg{flex:0 0 20px}
 .textBack{border:0;background:none;color:#526057;text-decoration:underline;padding:8px;cursor:pointer}
 @media(max-width:600px){.cartPanel{padding:22px 18px}.cartHead h2{font-size:26px}.cartItem img{width:88px;height:88px}}
+
+
+/* Clear rental package type label */
+.productType{display:inline-flex;align-items:center;width:max-content;margin:0 0 10px;padding:5px 8px;border-radius:3px;background:#eef2ed;color:#53675a;font-size:9px!important;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
