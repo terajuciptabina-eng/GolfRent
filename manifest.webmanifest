@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "GolfRent",
+  "short_name": "GolfRent",
+  "description": "GolfRent web application",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10251f",
+  "theme_color": "#10251f",
+  "icons": [
+    {
+      "src": "/app-icons/golfrent.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
