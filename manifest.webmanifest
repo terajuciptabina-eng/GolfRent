@@ -2,24 +2,14 @@
   "id": "/",
   "name": "GolfRent",
   "short_name": "GolfRent",
-  "description": "GolfRent web application",
+  "description": "GolfRent",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#10251f",
-  "theme_color": "#10251f",
+  "background_color": "#063e31",
+  "theme_color": "#063e31",
   "icons": [
-    {
-      "src": "/app-icons/golfrent-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/app-icons/golfrent-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
+    {"src": "/app-icons/golfrent-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/app-icons/golfrent-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
   ]
 }
